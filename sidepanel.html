@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video Notes</title>
+  <link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Video Notes</h1>
+      <button id="refreshBtn" class="ghost-btn">Обновить таймкод</button>
+    </header>
+
+    <section class="card">
+      <div class="meta-row">
+        <span class="label">Страница:</span>
+        <span id="pageTitle" class="value">—</span>
+      </div>
+      <div class="meta-row">
+        <span class="label">Таймкод:</span>
+        <span id="currentTime" class="value">—</span>
+      </div>
+      <textarea
+        id="noteInput"
+        placeholder="Напиши мысль по этому моменту..."
+        rows="5"
+      ></textarea>
+      <button id="saveBtn" class="primary-btn">Сохранить заметку</button>
+      <p id="status" class="status"></p>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <h2>Сохранённые заметки</h2>
+        <button id="clearBtn" class="ghost-btn danger">Очистить всё</button>
+      </div>
+      <div id="notesList" class="notes-list"></div>
+    </section>
+  </div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>

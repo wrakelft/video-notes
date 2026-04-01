@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Video Notes",
+  "version": "0.1.0",
+  "description": "Сохраняет заметки с таймкодом из видео на странице",
+  "permissions": ["storage", "sidePanel", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open Video Notes"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "128": "icons/icon-128.png"
+  }
+}
